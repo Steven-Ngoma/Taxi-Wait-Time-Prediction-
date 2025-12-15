@@ -1,0 +1,33 @@
+# Assignment/Academic files - not for portfolio
+ASSIGNMENT_SUMMARY.md
+Appendix_A_Declaration.md
+
+
+# Batch files - Windows specific
+*.bat
+
+# Large dataset - keeping smaller version for demo
+# taxi_wait_times_50000.csv
+
+# Amazon Q configuration
+.amazonq/
+
+# Duplicate/redundant files
+eda_visualizations.png
+wait_time_distribution.png
+taxi_wait_time_analysis.py
+
+# Keep these files for employers to run the app:
+# best_taxi_model.pkl
+# feature_scaler.pkl  
+# model_info.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment files
+.env
+venv/
+env/
